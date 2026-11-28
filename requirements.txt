@@ -1,0 +1,10 @@
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+catboost==1.2.10
+xgboost==3.2.0
+pytorch-tabnet==4.1.0
+torch==2.14.1+cpu
+pygam==0.12.0

@@ -1,0 +1,14 @@
+# competition data
+train.csv
+test.csv
+sample_submission.csv
+data/
+# generated outputs
+submission.csv
+submissions/
+mlruns/
+catboost_info/
+__pycache__/
+.ipynb_checkpoints/
+# duplicates of the smokescreen_* folders
+*.zip
